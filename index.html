@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JR Contabilidade - Assessorias e Certificação Digital em Teresina-PI. Contabilidade estratégica que gera resultados reais.">
+<title>JR Contabilidade | Assessorias & Certificação Digital</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:title" content="JR Contabilidade | Assessorias & Certificação Digital">
+<meta property="og:description" content="Contabilidade estratégica e consultoria que gera resultados. Confiança, transparência e crescimento garantidos.">
+<meta property="og:image" content="logo.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --red:#CC2222;
+  --red-d:#8B1A1A;
+  --red-light:#FEF2F2;
+  --red-mid:#FCDEDE;
+  --black:#0D0D0D;
+  --dark:#1A1A1A;
+  --white:#FFFFFF;
+  --gray:#F5F5F5;
+  --gray2:#EBEBEB;
+  --text:#0D0D0D;
+  --text-dim:#555555;
+  --text-dimmer:#888888;
+  --on-red:rgba(255,255,255,.75);
+  --on-red2:rgba(255,255,255,.45);
+  --tr:all 0.32s cubic-bezier(.4,0,.2,1);
+  --tr-s:all 0.5s cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--gray)}
+::-webkit-scrollbar-thumb{background:var(--red)}
+
+/* ── NAVBAR ───────────────────────────────────────── */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:var(--tr);border-bottom:1px solid transparent}
+.navbar.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(24px);padding:13px 0;border-bottom-color:rgba(204,34,34,.15);box-shadow:0 2px 20px rgba(0,0,0,.07)}
+.nav-wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;text-decoration:none}
+.nav-logo-img{height:48px;width:auto;display:block;transition:opacity .3s}
+.nav-logo:hover .nav-logo-img{opacity:.85}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:11px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;position:relative;transition:var(--tr)}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--white);transition:width .3s}
+.nav-links a:hover{color:var(--white)}
+.nav-links a:hover::after{width:100%}
+.navbar.scrolled .nav-links a{color:var(--text-dim)}
+.navbar.scrolled .nav-links a::after{background:var(--red)}
+.navbar.scrolled .nav-links a:hover{color:var(--text)}
+.nav-cta{color:var(--white)!important;border:1px solid rgba(255,255,255,.6)!important;padding:9px 22px;background:transparent;transition:var(--tr)!important}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{background:rgba(255,255,255,.15)!important}
+.navbar.scrolled .nav-cta{color:var(--white)!important;background:var(--red)!important;border-color:var(--red)!important}
+.navbar.scrolled .nav-cta:hover{background:var(--red-d)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;z-index:1001}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--white);transition:var(--tr)}
+.navbar.scrolled .hamburger span{background:var(--text)}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(4.5px,4.5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(4.5px,-4.5px)}
+
+/* ── HERO (VERMELHO) ──────────────────────────────── */
+.hero{min-height:100vh;background:var(--red);position:relative;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(0,0,0,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.06) 1px,transparent 1px);background-size:72px 72px;pointer-events:none;z-index:0}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 5% 60%,rgba(139,26,26,.5) 0%,transparent 55%),radial-gradient(ellipse 50% 60% at 90% 10%,rgba(180,30,30,.4) 0%,transparent 55%)}
+#canvas-particles{position:absolute;inset:0;pointer-events:none;z-index:1}
+.hero-tri{position:absolute;right:0;top:50%;transform:translateY(-50%);width:260px;height:300px;clip-path:polygon(0% 0%,100% 50%,0% 100%);background:rgba(0,0,0,.1);pointer-events:none;z-index:1}
+.hero-tri-sm{position:absolute;right:0;bottom:0;width:130px;height:130px;clip-path:polygon(100% 0%,100% 100%,0% 100%);border-right:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);pointer-events:none;z-index:1}
+.hero-wrap{max-width:1240px;margin:0 auto;padding:140px 40px 80px;position:relative;z-index:2;display:grid;grid-template-columns:55fr 45fr;gap:80px;align-items:center;width:100%}
+.hero-badge{display:inline-flex;align-items:center;gap:12px;margin-bottom:28px}
+.hero-badge-line{display:block;width:28px;height:1px;background:rgba(255,255,255,.6)}
+.hero-badge-text{font-size:10px;font-weight:700;color:rgba(255,255,255,.7);letter-spacing:3px;text-transform:uppercase}
+.hero-h1{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,74px);color:var(--white);line-height:1.08;margin-bottom:24px;font-weight:700}
+.hero-h1 em{font-style:italic;color:var(--white);text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:6px}
+.hero-p{font-size:16px;color:var(--on-red);line-height:1.82;margin-bottom:44px;max-width:460px;font-weight:300}
+.hero-btns{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.btn-gold{display:inline-flex;align-items:center;background:var(--white);color:var(--red);padding:14px 32px;font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:var(--tr);border:2px solid var(--white);position:relative;overflow:hidden}
+.btn-gold::before{content:'';position:absolute;inset:0;background:var(--black);transform:scaleX(0);transform-origin:right;transition:transform .38s cubic-bezier(.4,0,.2,1)}
+.btn-gold:hover{color:var(--white)}
+.btn-gold:hover::before{transform:scaleX(1);transform-origin:left}
+.btn-gold span{position:relative;z-index:1}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:rgba(255,255,255,.8);padding:14px 0;font-weight:500;font-size:13px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);transition:var(--tr)}
+.btn-ghost:hover{color:var(--white);border-bottom-color:var(--white)}
+.hero-cards{display:flex;flex-direction:column;gap:10px}
+.hero-logo-wrap{text-align:center;padding:4px 0 12px}
+.hero-logo-wrap img{height:110px;width:auto;display:inline-block;animation:floatY 6s ease-in-out infinite;animation-delay:-1s;border-radius:4px}
+.hcard{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-left:3px solid var(--white);padding:20px 24px;transition:var(--tr);animation:floatY 7s ease-in-out infinite;backdrop-filter:blur(8px)}
+.hcard:nth-child(3){animation-delay:-2.3s}
+.hcard:nth-child(4){animation-delay:-4.6s}
+.hcard:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.35);border-left-color:var(--white)}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.hcard-name{color:var(--white);font-weight:700;font-size:14px;letter-spacing:.3px}
+.hcard-sub{color:var(--on-red);font-size:11px;margin-top:3px;font-weight:400}
+.hcard-row{display:flex;border-top:1px solid rgba(255,255,255,.15);margin-top:14px;padding-top:14px}
+.hstat{flex:1;text-align:center;padding:0 8px;position:relative}
+.hstat:not(:last-child)::after{content:'';position:absolute;right:0;top:15%;width:1px;height:70%;background:rgba(255,255,255,.2)}
+.hstat-v{font-size:20px;font-weight:900;color:var(--white);letter-spacing:-1px}
+.hstat-l{font-size:9px;color:var(--on-red);margin-top:3px;letter-spacing:.5px;text-transform:uppercase}
+.scroll-arrow{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;animation:arrowBounce 2s ease-in-out infinite;z-index:2}
+@keyframes arrowBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+.scroll-arrow span{display:block;width:16px;height:16px;border-right:1px solid rgba(255,255,255,.5);border-bottom:1px solid rgba(255,255,255,.5);transform:rotate(45deg);margin:-6px}
+
+/* ── STRIP (BRANCO) ───────────────────────────────── */
+.strip{background:var(--white);padding:56px 0;border-top:4px solid var(--red);border-bottom:1px solid var(--gray2)}
+.strip-grid{max-width:1240px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1fr 1fr 1.3fr 1fr 1fr}
+.sitem{text-align:center;position:relative;padding:0 20px}
+.sitem:not(:last-child)::after{content:'';position:absolute;right:0;top:50%;transform:translateY(-50%);width:1px;height:48px;background:var(--gray2)}
+.snum{font-size:52px;font-weight:900;color:var(--red);line-height:1;margin-bottom:8px;letter-spacing:-3px;font-family:'Playfair Display',serif}
+.slabel{font-size:10px;color:var(--text-dim);font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.strip-logo{display:flex;align-items:center;justify-content:center;padding:0 24px;position:relative}
+.strip-logo:not(:last-child)::after{content:'';position:absolute;right:0;top:50%;transform:translateY(-50%);width:1px;height:48px;background:var(--gray2)}
+.strip-logo img{height:52px;width:auto}
+
+/* ── SHARED ───────────────────────────────────────── */
+.tag{display:inline-flex;align-items:center;gap:12px;color:var(--red);font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:16px}
+.tag::before{content:'';display:block;width:20px;height:1px;background:var(--red)}
+.tag.onred{color:rgba(255,255,255,.7)}
+.tag.onred::before{background:rgba(255,255,255,.5)}
+.sec-h2{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,50px);color:var(--text);margin-bottom:18px;line-height:1.14;font-weight:700}
+.sec-h2.onred{color:var(--white)}
+.sec-h2.onblack{color:var(--white)}
+.sec-p{font-size:15px;color:var(--text-dim);line-height:1.85;max-width:520px;font-weight:300}
+.sec-p.onred{color:var(--on-red)}
+.sec-p.onblack{color:rgba(255,255,255,.6)}
+
+/* ── ABOUT (BRANCO) ───────────────────────────────── */
+.about{padding:120px 0;background:var(--white)}
+.about-wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:46fr 54fr;gap:80px;align-items:start}
+.about-vis{position:relative;padding-bottom:40px}
+.qcard{background:var(--red);border-left:4px solid var(--red-d);padding:48px;position:relative;overflow:hidden}
+.qcard::before{content:'"';position:absolute;top:-30px;right:16px;font-size:200px;color:rgba(0,0,0,.1);font-family:'Playfair Display',serif;line-height:1;font-weight:700;pointer-events:none}
+.qcard-logo{height:52px;width:auto;display:block;margin-bottom:28px}
+.quote{font-family:'Playfair Display',serif;font-size:20px;color:var(--white);line-height:1.72;margin-bottom:28px;font-weight:400;font-style:italic;position:relative}
+.quote em{font-style:normal;color:var(--white);font-weight:700;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px}
+.q-author{display:flex;align-items:center;gap:14px}
+.q-av{width:44px;height:44px;background:var(--white);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;color:var(--red);flex-shrink:0;position:relative}
+.q-av::after{content:'';position:absolute;right:-7px;top:50%;transform:translateY(-50%);width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent var(--white)}
+.q-name{font-weight:700;color:var(--white);font-size:14px;letter-spacing:.2px}
+.q-role{font-size:10px;color:rgba(255,255,255,.7);margin-top:2px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.float-badge{position:absolute;bottom:0;right:0;background:var(--black);padding:18px 28px;display:flex;align-items:baseline;gap:8px}
+.fb-val{font-weight:900;color:var(--white);font-size:28px;line-height:1;letter-spacing:-1px;font-family:'Playfair Display',serif}
+.fb-lbl{font-size:9px;color:rgba(255,255,255,.6);letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.about-cnt{padding-top:4px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:40px;background:var(--gray2)}
+.val-c{background:var(--white);padding:24px;transition:var(--tr);position:relative;overflow:hidden;border-bottom:2px solid transparent}
+.val-c:hover{background:var(--red-light);border-bottom-color:var(--red)}
+.val-t{font-weight:700;color:var(--text);font-size:13px;margin-bottom:5px;letter-spacing:.5px;text-transform:uppercase}
+.val-p{font-size:13px;color:var(--text-dim);line-height:1.6;font-weight:300}
+
+/* ── SERVICES (VERMELHO CLARO) ────────────────────── */
+.services{padding:120px 0;background:var(--red-light)}
+.services-wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.sec-hdr{margin-bottom:60px}
+.sec-hdr.centered{text-align:center}
+.sec-hdr.centered .tag{justify-content:center}
+.sec-hdr.centered .sec-p{margin:0 auto}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--red-mid);counter-reset:svc}
+.sc{background:var(--white);padding:36px 32px 32px;transition:var(--tr-s);position:relative;overflow:hidden;display:flex;flex-direction:column;counter-increment:svc}
+.sc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.sc::after{content:counter(svc,decimal-leading-zero);position:absolute;top:20px;right:22px;font-size:54px;font-weight:900;color:rgba(204,34,34,.07);font-family:'Playfair Display',serif;letter-spacing:-2px;line-height:1;pointer-events:none;transition:var(--tr)}
+.sc:hover{background:var(--red-light);transform:translateY(-4px);box-shadow:0 12px 40px rgba(204,34,34,.15)}
+.sc:hover::before{transform:scaleX(1)}
+.sc:hover::after{color:rgba(204,34,34,.15)}
+.sc-ico{display:none}
+.sc-name{font-size:17px;font-weight:700;color:var(--text);margin-bottom:10px;letter-spacing:.2px;margin-top:8px}
+.sc-desc{font-size:13px;color:var(--text-dim);line-height:1.78;flex:1;font-weight:300}
+.sc-link{display:inline-flex;align-items:center;gap:6px;margin-top:20px;color:var(--red);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:var(--tr)}
+.sc:hover .sc-link{opacity:1;transform:translateY(0)}
+
+/* ── WHY US (VERMELHO) ────────────────────────────── */
+.why{padding:120px 0;background:var(--red);position:relative;overflow:hidden}
+.why::after{content:'';position:absolute;top:0;right:0;width:1px;height:100%;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.2),transparent)}
+.why-wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:52fr 48fr;gap:80px;align-items:start}
+.why-feats{display:flex;flex-direction:column;margin-top:40px}
+.wf{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.15);transition:var(--tr);border-left:3px solid transparent;padding-left:0}
+.wf:first-child{border-top:1px solid rgba(255,255,255,.15)}
+.wf:hover{border-left-color:var(--white);padding-left:14px}
+.wf-ico{font-size:34px;font-weight:900;color:rgba(255,255,255,.2);line-height:1;flex-shrink:0;width:52px;text-align:center;font-family:'Playfair Display',serif;transition:var(--tr);align-self:flex-start;padding-top:2px}
+.wf:hover .wf-ico{color:rgba(255,255,255,.55)}
+.wf-t{font-weight:700;color:var(--white);font-size:15px;margin-bottom:5px;letter-spacing:.2px}
+.wf-p{font-size:13px;color:var(--on-red);line-height:1.72;font-weight:300}
+.why-right{display:flex;flex-direction:column;gap:16px;padding-top:6px}
+.wrc{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:32px;position:relative;transition:var(--tr);backdrop-filter:blur(8px)}
+.wrc:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35)}
+.wrc.gold{background:var(--white);border-color:var(--white)}
+.wrc-logo{height:36px;width:auto;display:block;margin-bottom:14px}
+.stars{display:flex;gap:3px;margin-bottom:12px}
+.star{color:var(--white);font-size:15px;letter-spacing:1px}
+.wrc.gold .star{color:var(--red)}
+.w-review{font-size:14px;color:var(--on-red);line-height:1.78;font-style:italic;font-family:'Playfair Display',serif}
+.w-author{margin-top:16px;font-size:10px;color:rgba(255,255,255,.6);font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.big-rating{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.big-num{font-size:60px;font-weight:900;color:var(--red);line-height:1;letter-spacing:-3px;font-family:'Playfair Display',serif}
+.big-sub{font-size:9px;color:var(--text-dim);margin-top:4px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.w-note{font-size:13px;color:var(--text-dim);line-height:1.72;font-weight:300}
+
+/* ── PROCESS (BRANCO) ─────────────────────────────── */
+.process{padding:120px 0;background:var(--white)}
+.process-wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.process .tag{color:var(--red)}
+.process .tag::before{background:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;margin-top:0;background:var(--gray);border-top:3px solid var(--red)}
+.steps::before{display:none}
+.step{padding:40px 32px 36px;position:relative;border-right:1px solid var(--gray2);transition:var(--tr)}
+.step:last-child{border-right:none}
+.step:hover{background:var(--red-light)}
+.step-n{font-size:76px;font-weight:900;color:rgba(204,34,34,.12);line-height:1;margin-bottom:16px;font-family:'Playfair Display',serif;letter-spacing:-4px;transition:var(--tr)}
+.step:hover .step-n{color:rgba(204,34,34,.28)}
+.step-t{font-weight:700;color:var(--text);font-size:15px;margin-bottom:8px;letter-spacing:.2px}
+.step-p{font-size:13px;color:var(--text-dim);line-height:1.72;font-weight:300}
+
+/* ── CTA BAND (PRETO) ─────────────────────────────── */
+.cta-band{padding:90px 0;background:var(--black);position:relative;overflow:hidden}
+.cta-band::before{content:'';position:absolute;right:-60px;top:-60px;width:320px;height:320px;clip-path:polygon(50% 0%,100% 100%,0% 100%);background:rgba(204,34,34,.08)}
+.cta-band::after{content:'';position:absolute;left:25%;bottom:-80px;width:180px;height:180px;clip-path:polygon(0% 0%,100% 50%,0% 100%);background:rgba(204,34,34,.06)}
+.cta-wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:40px;position:relative;z-index:1}
+.cta-logo{height:80px;width:auto;flex-shrink:0;display:block;filter:brightness(0) invert(1);opacity:.15}
+.cta-t{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,44px);color:var(--white);margin-bottom:8px;font-weight:700}
+.cta-p{font-size:15px;color:rgba(255,255,255,.6);font-weight:300}
+.cta-btns{display:flex;gap:16px;flex-shrink:0}
+.btn-dark{display:inline-flex;align-items:center;background:var(--red);color:var(--white);padding:14px 32px;font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:var(--tr);border:1px solid var(--red)}
+.btn-dark:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn-border{display:inline-flex;align-items:center;background:transparent;color:var(--white);padding:14px 32px;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:1px solid rgba(255,255,255,.3);transition:var(--tr)}
+.btn-border:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6)}
+
+/* ── CONTACT (BRANCO) ─────────────────────────────── */
+.contact{padding:120px 0;background:var(--white)}
+.contact-wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:38fr 62fr;gap:80px}
+.contact-logo{height:56px;width:auto;display:block;margin-bottom:28px}
+.c-info-items{display:flex;flex-direction:column;margin-top:40px}
+.ci{display:flex;flex-direction:column;gap:4px;padding:20px 0 20px 14px;border-bottom:1px solid var(--gray2);transition:var(--tr);position:relative}
+.ci::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:0;background:var(--red);transition:height .32s}
+.ci:hover::before{height:55%}
+.ci:first-child{border-top:1px solid var(--gray2)}
+.ci-lbl{font-size:9px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:2.5px}
+.ci-val{font-size:15px;color:var(--text);font-weight:500;line-height:1.5;margin-top:3px}
+.ci-val small{display:block;font-size:12px;color:var(--text-dimmer);font-weight:300;margin-top:2px}
+.form-card{background:var(--white);border:1px solid var(--gray2);border-top:3px solid var(--red);padding:48px;box-shadow:0 4px 30px rgba(0,0,0,.06)}
+.form-card h3{font-family:'Playfair Display',serif;font-size:28px;color:var(--text);margin-bottom:6px;font-weight:700}
+.form-card .sub{font-size:13px;color:var(--text-dimmer);margin-bottom:32px;font-weight:300;letter-spacing:.3px}
+.fg{margin-bottom:20px}
+.fl{display:block;font-size:9px;font-weight:700;color:var(--text-dim);margin-bottom:8px;letter-spacing:2.5px;text-transform:uppercase}
+.fi,.fs,.ft{width:100%;padding:13px 16px;border:1px solid var(--gray2);background:var(--white);font-family:'Inter',sans-serif;font-size:14px;color:var(--text);transition:var(--tr);outline:none;border-radius:0;-webkit-appearance:none}
+.fi::placeholder,.ft::placeholder{color:var(--text-dimmer);font-weight:300}
+.fi:focus,.fs:focus,.ft:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(204,34,34,.08)}
+.fs{color:var(--text-dim)}
+.ft{height:110px;resize:vertical}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fsub{width:100%;padding:15px;background:var(--red);color:var(--white);border:1px solid var(--red);font-family:'Inter',sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;cursor:pointer;transition:var(--tr);display:flex;align-items:center;justify-content:center;border-radius:0;position:relative;overflow:hidden}
+.fsub::before{content:'';position:absolute;inset:0;background:var(--black);transform:scaleX(0);transform-origin:right;transition:transform .38s cubic-bezier(.4,0,.2,1)}
+.fsub:hover{color:var(--white)}
+.fsub:hover::before{transform:scaleX(1);transform-origin:left}
+.fsub span{position:relative;z-index:1}
+
+/* ── FOOTER (PRETO) ───────────────────────────────── */
+.footer{background:var(--black);padding:80px 0 0;border-top:4px solid var(--red)}
+.footer-grid{max-width:1240px;margin:0 auto;padding:0 40px 60px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px}
+.f-brand-logo{display:flex;align-items:center;gap:0;margin-bottom:20px}
+.f-logo-img{height:60px;width:auto;display:block;filter:brightness(0) invert(1)}
+.f-desc{font-size:13px;color:rgba(255,255,255,.45);line-height:1.82;margin-bottom:28px;font-weight:300;max-width:280px}
+.f-socials{display:flex;gap:8px}
+.f-soc{padding:7px 14px;background:transparent;border:1px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.45);text-decoration:none;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;transition:var(--tr)}
+.f-soc:hover{background:var(--red);border-color:var(--red);color:var(--white)}
+.f-col-t{font-size:10px;font-weight:700;color:var(--white);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:20px}
+.f-links{display:flex;flex-direction:column;gap:12px;list-style:none}
+.f-links a{font-size:13px;color:rgba(255,255,255,.4);text-decoration:none;transition:var(--tr);font-weight:300}
+.f-links a:hover{color:var(--white);padding-left:6px}
+.f-bottom{border-top:1px solid rgba(255,255,255,.07);padding:24px 40px;max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.f-copy{font-size:12px;color:rgba(255,255,255,.22);letter-spacing:.3px}
+.f-copy span{color:var(--red)}
+.f-crc{font-size:11px;color:rgba(255,255,255,.16);letter-spacing:.5px}
+.f-disc{border-top:1px solid rgba(255,255,255,.05);max-width:1240px;margin:0 auto;padding:18px 40px 26px;font-size:12px;line-height:1.6;color:rgba(255,255,255,.55);letter-spacing:.2px;text-align:center;font-weight:400}
+
+/* ── WHATSAPP FLOAT ───────────────────────────────── */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:999}
+.wa-btn{display:flex;align-items:center;background:var(--red);color:var(--white);text-decoration:none;padding:14px 24px;font-weight:700;font-size:12px;letter-spacing:1px;border:2px solid var(--red);transition:var(--tr);animation:floatWA 4s ease-in-out infinite;white-space:nowrap}
+.wa-btn:hover{background:var(--red-d);border-color:var(--red-d);transform:translateY(-2px)}
+@keyframes floatWA{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+/* ── SCROLL REVEAL ────────────────────────────────── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.up{transform:translateY(24px)}
+.reveal.left{transform:translateX(-24px)}
+.reveal.right{transform:translateX(24px)}
+.reveal.done{opacity:1;transform:translate(0)}
+[data-d="1"]{transition-delay:.1s}[data-d="2"]{transition-delay:.2s}[data-d="3"]{transition-delay:.3s}
+[data-d="4"]{transition-delay:.4s}[data-d="5"]{transition-delay:.5s}[data-d="6"]{transition-delay:.6s}
+
+/* ── CALENDÁRIO FISCAL ────────────────────────────── */
+.fiscal-cal{padding:120px 0;background:var(--white)}
+.fiscal-wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.cal-nav-row{display:flex;align-items:center;justify-content:space-between;margin-top:60px;margin-bottom:32px}
+.cal-nav-btn{background:none;border:1px solid var(--gray2);padding:10px 22px;font-family:'Inter',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text-dim);cursor:pointer;transition:var(--tr)}
+.cal-nav-btn:hover{border-color:var(--red);color:var(--red)}
+.cal-month-title{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--text);text-align:center}
+.cal-month-title span{display:block;font-size:10px;font-family:'Inter',sans-serif;font-weight:700;color:var(--red);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:4px}
+.cal-list{display:flex;flex-direction:column;gap:2px}
+.cal-item{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:24px;padding:18px 24px;background:var(--gray);border-left:3px solid transparent;transition:var(--tr)}
+.cal-item:hover{background:var(--red-light);border-left-color:var(--red)}
+.cal-item.urgent{border-left-color:var(--red);background:#fff5f5}
+.cal-item.urgent .cal-date{color:var(--red)}
+.cal-item.urgent .cal-badge{background:var(--red);color:var(--white)}
+.cal-item.soon{border-left-color:#D97706;background:#FFFBF0}
+.cal-item.soon .cal-date{color:#D97706}
+.cal-item.soon .cal-badge{background:#D97706;color:var(--white)}
+.cal-date{font-size:26px;font-weight:900;color:var(--text-dimmer);font-family:'Playfair Display',serif;line-height:1}
+.cal-date small{display:block;font-size:9px;font-weight:700;color:var(--text-dimmer);font-family:'Inter',sans-serif;letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+.cal-name{font-weight:700;color:var(--text);font-size:14px;margin-bottom:3px}
+.cal-desc{font-size:12px;color:var(--text-dim);font-weight:300}
+.cal-badge{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;background:var(--gray2);color:var(--text-dimmer);white-space:nowrap}
+.cal-empty{text-align:center;padding:60px 20px;color:var(--text-dimmer);font-size:14px;font-weight:300;background:var(--gray)}
+
+/* ── FAQ ──────────────────────────────────────────── */
+.faq-sec{padding:120px 0;background:var(--red-light)}
+.faq-wrap{max-width:900px;margin:0 auto;padding:0 40px}
+.faq-sec .tag{color:var(--red)}
+.faq-sec .tag::before{background:var(--red)}
+.faq-list{margin-top:60px;border-top:1px solid var(--red-mid)}
+.faq-item{border-bottom:1px solid var(--red-mid)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;cursor:pointer;font-family:'Inter',sans-serif;transition:var(--tr)}
+.faq-q-text{font-size:15px;font-weight:600;color:var(--text);line-height:1.4;transition:color .25s}
+.faq-item.open .faq-q-text{color:var(--red)}
+.faq-icon{width:26px;height:26px;border:1.5px solid var(--red);flex-shrink:0;position:relative;transition:background .25s}
+.faq-icon::before,.faq-icon::after{content:'';position:absolute;top:50%;left:50%;background:var(--red);transition:var(--tr)}
+.faq-icon::before{width:10px;height:1.5px;transform:translate(-50%,-50%)}
+.faq-icon::after{width:1.5px;height:10px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-icon{background:var(--red)}
+.faq-item.open .faq-icon::before,.faq-item.open .faq-icon::after{background:var(--white)}
+.faq-item.open .faq-icon::after{transform:translate(-50%,-50%) scaleY(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a-inner{padding-bottom:24px;font-size:14px;color:var(--text-dim);line-height:1.88;font-weight:300}
+
+/* ── MODAL AGENDAMENTO ────────────────────────────── */
+.modal-overlay{position:fixed;inset:0;background:rgba(13,13,13,.75);z-index:2000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .32s;backdrop-filter:blur(4px)}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal-box{background:var(--white);max-width:560px;width:100%;border-top:4px solid var(--red);padding:48px;position:relative;transform:translateY(24px);transition:transform .38s cubic-bezier(.4,0,.2,1);max-height:90vh;overflow-y:auto}
+.modal-overlay.open .modal-box{transform:translateY(0)}
+.modal-close{position:absolute;top:18px;right:18px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-dimmer);line-height:1;padding:6px 8px;transition:color .2s;font-weight:300}
+.modal-close:hover{color:var(--red)}
+.modal-box h3{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--text);margin-bottom:6px}
+.modal-box .sub{font-size:13px;color:var(--text-dimmer);margin-bottom:32px;font-weight:300}
+.btn-sched{display:inline-flex;align-items:center;background:transparent;color:var(--white);padding:14px 28px;font-weight:700;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:1.5px solid rgba(255,255,255,.6);cursor:pointer;font-family:'Inter',sans-serif;transition:var(--tr);text-decoration:none}
+.btn-sched:hover{background:rgba(255,255,255,.15);border-color:var(--white)}
+
+/* ── RESPONSIVE ADDITIONS ─────────────────────────── */
+@media(max-width:968px){
+  .docs-grid{grid-template-columns:1fr 1fr}
+  .cal-item{grid-template-columns:60px 1fr}
+  .cal-badge{display:none}
+  .faq-wrap{padding:0 24px}
+  .docs-wrap,.fiscal-wrap{padding-left:24px;padding-right:24px}
+}
+@media(max-width:580px){
+  .docs-grid{grid-template-columns:1fr}
+  .docs-tabs{overflow-x:auto;white-space:nowrap}
+  .modal-box{padding:28px 20px}
+}
+
+/* ── RESPONSIVE ───────────────────────────────────── */
+@media(max-width:1024px){
+  .nav-wrap,.hero-wrap,.about-wrap,.services-wrap,.why-wrap,.process-wrap,.cta-wrap,.contact-wrap,.footer-grid,.f-bottom,.strip-grid{padding-left:24px;padding-right:24px}
+}
+@media(max-width:968px){
+  .nav-links{display:none;position:fixed;inset:0;background:rgba(204,34,34,.98);backdrop-filter:blur(24px);flex-direction:column;align-items:center;justify-content:center;gap:28px;z-index:999}
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:14px;letter-spacing:3px;color:var(--white)}
+  .navbar.scrolled .nav-links a{color:var(--white)}
+  .hamburger{display:flex}
+  .hero-wrap{grid-template-columns:1fr;gap:40px;text-align:center;padding-top:120px}
+  .hero-p{margin:0 auto 44px}
+  .hero-btns{justify-content:center}
+  .hero-badge{justify-content:center}
+  .hero-tri,.hero-tri-sm{display:none}
+  .hero-logo-wrap{display:none}
+  .strip-grid{grid-template-columns:1fr 1fr;row-gap:32px}
+  .strip-logo{grid-column:1/-1;border-top:1px solid var(--gray2);border-bottom:1px solid var(--gray2);padding:20px 0}
+  .strip-logo::after{display:none!important}
+  .sitem:nth-child(2)::after,.sitem:nth-child(4)::after,.sitem:nth-child(5)::after{display:none}
+  .about-wrap{grid-template-columns:1fr}
+  .float-badge{position:relative;bottom:auto;right:auto;margin-top:20px;display:inline-flex}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .why-wrap{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .cta-wrap{flex-direction:column;text-align:center}
+  .cta-logo{display:none}
+  .contact-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .f-bottom{flex-direction:column;text-align:center}
+  .f-disc{padding-left:24px;padding-right:24px}
+  .why::after{display:none}
+}
+@media(max-width:580px){
+  .s-grid{grid-template-columns:1fr}
+  .vals{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .strip-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .form-card{padding:28px 24px}
+  .cta-btns{flex-direction:column;width:100%}
+  .btn-dark,.btn-border{justify-content:center}
+  .snum{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAVBAR ──────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-wrap">
+    <a href="#home" class="nav-logo">
+      <img src="logo.png" alt="JR Contabilidade" class="nav-logo-img">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeNav()">Início</a></li>
+      <li><a href="#sobre" onclick="closeNav()">Sobre</a></li>
+      <li><a href="#servicos" onclick="closeNav()">Serviços</a></li>
+      <li><a href="#processo" onclick="closeNav()">Como Funciona</a></li>
+      <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+      <li><a href="#contato" onclick="closeNav()">Contato</a></li>
+      <li><a href="#" class="nav-cta" onclick="closeNav();openModal();return false;">Agendar Consulta</a></li>
+    </ul>
+    <div class="hamburger" id="ham" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ── HERO ────────────────────────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <canvas id="canvas-particles"></canvas>
+  <div class="hero-tri"></div>
+  <div class="hero-tri-sm"></div>
+
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-badge">
+        <span class="hero-badge-line"></span>
+        <span class="hero-badge-text">Teresina · Piauí · Brasil</span>
+      </div>
+      <h1 class="hero-h1">
+        Contabilidade que<br>
+        <em>gera resultados</em><br>
+        reais
+      </h1>
+      <p class="hero-p">
+        Estratégia contábil, assessoria empresarial e certificação digital com transparência, confiança e dedicação total ao crescimento do seu negócio.
+      </p>
+      <div class="hero-btns">
+        <a href="#contato" class="btn-gold"><span>Falar com Especialista</span></a>
+        <a href="#" class="btn-ghost" onclick="openModal();return false;">Agendar Consulta Gratuita →</a>
+      </div>
+    </div>
+
+    <div class="hero-cards">
+      <div class="hero-logo-wrap">
+        <img src="logo.png" alt="JR Contabilidade">
+      </div>
+      <div class="hcard">
+        <div class="hcard-name">Gestão Contábil</div>
+        <div class="hcard-sub">Controle total do seu negócio</div>
+        <div class="hcard-row">
+          <div class="hstat"><div class="hstat-v">+7</div><div class="hstat-l">Anos no mercado</div></div>
+          <div class="hstat"><div class="hstat-v">5★</div><div class="hstat-l">Google Maps</div></div>
+          <div class="hstat"><div class="hstat-v">100%</div><div class="hstat-l">Dedicação</div></div>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-name">Certificação Digital</div>
+        <div class="hcard-sub">Emissão rápida e segura A1/A3</div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-name">Consultoria Estratégica</div>
+        <div class="hcard-sub">Decisões inteligentes para crescer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-arrow"><span></span><span></span><span></span></div>
+</section>
+
+<!-- ── STRIP DE NÚMEROS ─────────────────────────────── -->
+<section class="strip">
+  <div class="strip-grid">
+    <div class="sitem reveal up"><div class="snum" data-count="7">0</div><div class="slabel">Anos de Mercado</div></div>
+    <div class="sitem reveal up" data-d="2"><div class="snum" data-count="200">0</div><div class="slabel">Clientes Atendidos</div></div>
+    <div class="strip-logo reveal up" data-d="3">
+      <img src="logo.png" alt="JR Contabilidade">
+    </div>
+    <div class="sitem reveal up" data-d="4"><div class="snum" data-count="9">0</div><div class="slabel">Serviços Especializados</div></div>
+    <div class="sitem reveal up" data-d="5"><div class="snum">5★</div><div class="slabel">Avaliação Google Maps</div></div>
+  </div>
+</section>
+
+<!-- ── SOBRE ────────────────────────────────────────── -->
+<section class="about" id="sobre">
+  <div class="about-wrap">
+    <div class="about-vis reveal left">
+      <div class="qcard">
+        <img src="logo.png" alt="JR Contabilidade" class="qcard-logo">
+        <div class="quote">
+          "Nossa missão é transformar a contabilidade em uma ferramenta de
+          <em>crescimento e liberdade</em> para o seu negócio."
+        </div>
+        <div class="q-author">
+          <div class="q-av">J</div>
+          <div>
+            <div class="q-name">Equipe JR</div>
+            <div class="q-role">Contadores Especializados · CRC-PI</div>
+          </div>
+        </div>
+      </div>
+      <div class="float-badge">
+        <div class="fb-val">5,0</div>
+        <div>
+          <div class="fb-lbl">Nota Máxima</div>
+          <div class="fb-lbl">Google Maps</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-cnt reveal right">
+      <div class="tag">Sobre Nós</div>
+      <h2 class="sec-h2">Contabilidade estratégica para empresas que querem crescer</h2>
+      <p class="sec-p">
+        A JR Contabilidade é um escritório especializado em Teresina-PI com anos de atuação no mercado. Nossos profissionais tratam cada cliente de forma singular, transformando problemas em soluções contábeis eficientes.
+      </p>
+      <div class="vals">
+        <div class="val-c"><div class="val-t">Confiança</div><div class="val-p">Relação leal e transparente com cada cliente.</div></div>
+        <div class="val-c"><div class="val-t">Resultados</div><div class="val-p">Foco no crescimento real do seu negócio.</div></div>
+        <div class="val-c"><div class="val-t">Agilidade</div><div class="val-p">Processos ágeis e respostas rápidas.</div></div>
+        <div class="val-c"><div class="val-t">Segurança</div><div class="val-p">Compliance e conformidade fiscal garantidos.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVIÇOS ─────────────────────────────────────── -->
+<section class="services" id="servicos">
+  <div class="services-wrap">
+    <div class="sec-hdr centered">
+      <div class="tag">Serviços</div>
+      <h2 class="sec-h2">Soluções completas para o seu negócio</h2>
+      <p class="sec-p">Do planejamento à execução, cuidamos de toda a parte contábil para você focar no que realmente importa: crescer.</p>
+    </div>
+    <div class="s-grid">
+      <div class="sc reveal up"><h3 class="sc-name">Contabilidade Geral</h3><p class="sc-desc">Escrituração contábil, balancetes e demonstrações financeiras com precisão e conformidade total com as normas vigentes.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="1"><h3 class="sc-name">Abertura de Empresas</h3><p class="sc-desc">Constituição e regularização ágil, cuidando de todos os aspectos legais, fiscais e societários do seu negócio.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="2"><h3 class="sc-name">Certificação Digital</h3><p class="sc-desc">Emissão e renovação de certificados digitais A1 e A3 para pessoas físicas e jurídicas com suporte completo.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="3"><h3 class="sc-name">Planejamento Tributário</h3><p class="sc-desc">Estratégias legais para redução da carga tributária, enquadrando sua empresa no regime fiscal mais vantajoso.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="4"><h3 class="sc-name">Folha de Pagamento</h3><p class="sc-desc">Processamento de folha, cálculo de encargos, FGTS, INSS e todas as obrigações trabalhistas e previdenciárias.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="5"><h3 class="sc-name">Declarações de IR</h3><p class="sc-desc">IRPF e IRPJ com máxima restituição, evitando autuações e garantindo conformidade fiscal plena.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up"><h3 class="sc-name">Consultoria Empresarial</h3><p class="sc-desc">Análise de desempenho financeiro, projeções e estratégias para tomada de decisão mais segura e inteligente.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="1"><h3 class="sc-name">Gestão Fiscal</h3><p class="sc-desc">Apuração de impostos, obrigações acessórias (SPED, DCTF, EFD) e gestão completa da vida fiscal da empresa.</p><span class="sc-link">Saiba mais →</span></div>
+      <div class="sc reveal up" data-d="2"><h3 class="sc-name">Assessoria Empresarial</h3><p class="sc-desc">Suporte completo na gestão do negócio, da estruturação societária às decisões estratégicas de crescimento.</p><span class="sc-link">Saiba mais →</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── POR QUE NÓS ──────────────────────────────────── -->
+<section class="why">
+  <div class="why-wrap">
+    <div class="reveal left">
+      <div class="tag onred">Por que nos escolher</div>
+      <h2 class="sec-h2 onred">Seu sucesso é a nossa prioridade</h2>
+      <p class="sec-p onred">Somos mais que um escritório contábil. Somos parceiros estratégicos comprometidos com o crescimento sustentável do seu negócio em Teresina e região.</p>
+      <div class="why-feats">
+        <div class="wf"><div class="wf-ico">01</div><div><div class="wf-t">Atendimento Personalizado</div><div class="wf-p">Cada cliente recebe atenção exclusiva, com soluções adaptadas à sua realidade e setor.</div></div></div>
+        <div class="wf"><div class="wf-ico">02</div><div><div class="wf-t">Transparência Total</div><div class="wf-p">Relatórios claros e comunicação direta. Você sempre sabe o que está acontecendo.</div></div></div>
+        <div class="wf"><div class="wf-ico">03</div><div><div class="wf-t">Cumprimento de Prazos</div><div class="wf-p">Pontualidade nas entregas e obrigações fiscais, evitando multas desnecessárias.</div></div></div>
+        <div class="wf"><div class="wf-ico">04</div><div><div class="wf-t">Tecnologia Aplicada</div><div class="wf-p">Sistemas modernos para mais agilidade, segurança e confiabilidade nos processos.</div></div></div>
+      </div>
+    </div>
+
+    <div class="why-right reveal right">
+      <div class="wrc">
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="w-review">"A JR Contabilidade transformou completamente a gestão financeira do meu negócio. Profissionais sérios, transparentes e sempre disponíveis. Recomendo sem hesitar!"</p>
+        <div class="w-author">— Cliente verificado · Google Maps</div>
+      </div>
+      <div class="wrc gold">
+        <img src="logo.png" alt="JR Contabilidade" class="wrc-logo">
+        <div class="big-rating">
+          <div class="big-num">5,0</div>
+          <div>
+            <div class="stars" style="margin-bottom:5px"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="big-sub">Nota máxima no Google Maps</div>
+          </div>
+        </div>
+        <div class="w-note">Avaliados pelos nossos clientes com nota máxima. Excelência que se confirma em cada serviço prestado.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── COMO FUNCIONA ────────────────────────────────── -->
+<section class="process" id="processo">
+  <div class="process-wrap">
+    <div class="sec-hdr centered" style="margin-bottom:56px">
+      <div class="tag">Como Funciona</div>
+      <h2 class="sec-h2">Simples, rápido e eficiente</h2>
+      <p class="sec-p" style="margin:0 auto">Do primeiro contato à solução completa, nosso processo foi desenhado para ser ágil e totalmente transparente.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal up"><div class="step-n">01</div><div class="step-t">Primeiro Contato</div><p class="step-p">Fale pelo WhatsApp, telefone ou formulário. Resposta rápida garantida.</p></div>
+      <div class="step reveal up" data-d="2"><div class="step-n">02</div><div class="step-t">Diagnóstico Gratuito</div><p class="step-p">Analisamos sua situação e identificamos as melhores soluções para o negócio.</p></div>
+      <div class="step reveal up" data-d="3"><div class="step-n">03</div><div class="step-t">Proposta Personalizada</div><p class="step-p">Apresentamos proposta clara, sem letras miúdas, adaptada à sua realidade.</p></div>
+      <div class="step reveal up" data-d="4"><div class="step-n">04</div><div class="step-t">Execução e Resultado</div><p class="step-p">Nossa equipe age com comprometimento total, entregando resultados reais.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CALENDÁRIO FISCAL ─────────────────────────────── -->
+<section class="fiscal-cal" id="calendario">
+  <div class="fiscal-wrap">
+    <div class="sec-hdr centered">
+      <div class="tag">Obrigações Fiscais</div>
+      <h2 class="sec-h2">Calendário Fiscal Interativo</h2>
+      <p class="sec-p" style="margin:0 auto">Acompanhe os principais vencimentos fiscais do mês e nunca pague multas por atraso.</p>
+    </div>
+    <div class="cal-nav-row">
+      <button class="cal-nav-btn" onclick="calNav(-1)">← Mês Anterior</button>
+      <div class="cal-month-title"><span>Calendário Fiscal</span><span id="calTitle"></span></div>
+      <button class="cal-nav-btn" onclick="calNav(1)">Próximo Mês →</button>
+    </div>
+    <div class="cal-list" id="calList"></div>
+  </div>
+</section>
+
+<!-- ── MODAL AGENDAMENTO ──────────────────────────────── -->
+<div class="modal-overlay" id="agendModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h3>Agendar Consulta Gratuita</h3>
+    <p class="sub">Preencha os dados abaixo e entraremos em contato pelo WhatsApp para confirmar o horário.</p>
+    <form onsubmit="submitAgend(event)">
+      <div class="fg"><label class="fl">Nome Completo *</label><input type="text" class="fi" id="agNome" placeholder="Seu nome completo" required></div>
+      <div class="frow">
+        <div class="fg"><label class="fl">WhatsApp *</label><input type="tel" class="fi" id="agTel" placeholder="(86) 00000-0000" required></div>
+        <div class="fg"><label class="fl">Tipo de Empresa</label>
+          <select class="fs" id="agTipo">
+            <option value="">Selecione...</option>
+            <option>MEI</option>
+            <option>Microempresa (ME)</option>
+            <option>Empresa de Pequeno Porte (EPP)</option>
+            <option>LTDA / SA</option>
+            <option>Ainda não tenho empresa</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label class="fl">Melhor horário para contato</label>
+        <select class="fs" id="agHora">
+          <option value="">Selecione...</option>
+          <option>Manhã (08h às 12h)</option>
+          <option>Tarde (13h às 17h)</option>
+          <option>Qualquer horário</option>
+        </select>
+      </div>
+      <div class="fg"><label class="fl">Assunto da Consulta</label><textarea class="ft" id="agAssunto" placeholder="Descreva brevemente o que precisa (abertura de empresa, planejamento tributário, certificação digital...)" style="height:90px"></textarea></div>
+      <button type="submit" class="fsub"><span>Agendar via WhatsApp</span></button>
+    </form>
+  </div>
+</div>
+
+<!-- ── CTA BANNER ───────────────────────────────────── -->
+<section class="cta-band">
+  <div class="cta-wrap">
+    <img src="logo.png" alt="" class="cta-logo" aria-hidden="true">
+    <div>
+      <h2 class="cta-t">Pronto para transformar sua contabilidade?</h2>
+      <p class="cta-p">Fale com um especialista agora mesmo. Atendimento ágil e sem compromisso.</p>
+    </div>
+    <div class="cta-btns">
+      <a href="https://wa.me/5586900000000" class="btn-dark" target="_blank">WhatsApp</a>
+      <a href="#contato" class="btn-border">Formulário</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTATO ──────────────────────────────────────── -->
+<section class="contact" id="contato">
+  <div class="contact-wrap">
+    <div class="reveal left">
+      <img src="logo.png" alt="JR Contabilidade" class="contact-logo">
+      <div class="tag">Contato</div>
+      <h2 class="sec-h2">Vamos conversar sobre o seu negócio</h2>
+      <p class="sec-p">Estamos prontos para atender você com agilidade e dedicação.</p>
+      <div class="c-info-items">
+        <div class="ci"><div class="ci-lbl">Endereço</div><div class="ci-val">Rua das Palmeiras, 450 — Centro<small>Teresina - PI · CEP 64000-000</small></div></div>
+        <div class="ci"><div class="ci-lbl">WhatsApp / Telefone</div><div class="ci-val">(86) 90000-0000<small>Telefone fixo: (86) 3000-0000 · Atendimento rápido via WhatsApp</small></div></div>
+        <div class="ci"><div class="ci-lbl">E-mail</div><div class="ci-val">contato@jrcontabilidade.com.br</div></div>
+        <div class="ci"><div class="ci-lbl">Horário de Atendimento</div><div class="ci-val">Segunda à Sexta: 08:00 – 18:00<small>Sábado: 08:00 – 12:00</small></div></div>
+      </div>
+    </div>
+
+    <div class="form-card reveal right">
+      <h3>Envie sua mensagem</h3>
+      <p class="sub">Responderemos em até 24 horas úteis.</p>
+      <form id="cForm" onsubmit="handleForm(event)">
+        <div class="frow">
+          <div class="fg"><label class="fl">Nome Completo *</label><input type="text" class="fi" placeholder="Seu nome" required></div>
+          <div class="fg"><label class="fl">Telefone / WhatsApp *</label><input type="tel" class="fi" placeholder="(86) 00000-0000" required></div>
+        </div>
+        <div class="fg"><label class="fl">E-mail *</label><input type="email" class="fi" placeholder="seu@email.com" required></div>
+        <div class="fg">
+          <label class="fl">Serviço de Interesse</label>
+          <select class="fs">
+            <option value="">Selecione um serviço...</option>
+            <option>Contabilidade Geral</option>
+            <option>Abertura de Empresa</option>
+            <option>Certificação Digital</option>
+            <option>Planejamento Tributário</option>
+            <option>Folha de Pagamento</option>
+            <option>Declaração de IR</option>
+            <option>Consultoria Empresarial</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="fg"><label class="fl">Mensagem</label><textarea class="ft" placeholder="Conte-nos sobre sua necessidade..."></textarea></div>
+        <button type="submit" class="fsub"><span>Enviar Mensagem</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ──────────────────────────────────────────── -->
+<section class="faq-sec" id="faq">
+  <div class="faq-wrap">
+    <div class="sec-hdr centered">
+      <div class="tag">Dúvidas Frequentes</div>
+      <h2 class="sec-h2">Perguntas mais comuns</h2>
+      <p class="sec-p" style="margin:0 auto">Respostas diretas para as principais dúvidas sobre contabilidade, abertura de empresas e regimes tributários.</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Como abrir uma empresa em Teresina-PI?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">O processo envolve escolha do tipo societário (MEI, ME, EPP, LTDA), registro na Junta Comercial do Piauí, obtenção de CNPJ na Receita Federal, Inscrição Estadual e Municipal, além de alvará de funcionamento junto à Prefeitura de Teresina. Nosso escritório cuida de todo o processo, do início ao fim, geralmente em 10 a 15 dias úteis. Entre em contato para uma orientação gratuita.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Qual a diferença entre MEI e ME (Microempresa)?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">O MEI (Microempreendedor Individual) permite faturamento de até R$ 81 mil por ano, não pode ter sócios e contrata até 1 funcionário. A ME (Microempresa) permite faturamento de até R$ 360 mil anuais e pode ter sócios. A principal diferença está no porte, nas obrigações acessórias e nas possibilidades de crescimento. A escolha certa depende do seu plano de negócios.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Quando devo trocar de regime tributário?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">A mudança de regime tributário só pode ser feita anualmente, até janeiro de cada ano. Os principais sinais de que é hora de revisar: sua carga tributária aumentou muito, o faturamento cresceu (ou caiu) significativamente, houve mudança no tipo de atividade, ou a margem de lucro mudou. Fazemos esse diagnóstico gratuitamente para nossos clientes e potenciais clientes.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Quais documentos preciso enviar todo mês para minha contabilidade?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Depende do seu regime. No geral, são: notas fiscais de compras e vendas, extratos bancários de todas as contas empresariais, comprovantes de despesas operacionais, folha de ponto dos funcionários, e recibos de pagamentos. Fale com nossa equipe para receber a lista personalizada para o seu tipo de empresa.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Como funciona a Certificação Digital e para que serve?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">A Certificação Digital é uma identidade eletrônica que garante autenticidade e validade jurídica às transações online. É obrigatória para empresas com funcionários (eSocial), emissão de NF-e, declarações fiscais e acesso a sistemas do governo. Emitimos certificados A1 (armazenado no computador) e A3 (em token ou cartão) com validade de 1 a 3 anos, com agendamento presencial em Teresina.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Vocês atendem empresas de fora de Teresina?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Sim. Atendemos clientes em todo o Piauí e demais estados do Brasil de forma 100% digital. O envio de documentos é feito por plataforma online segura, e o atendimento ocorre via WhatsApp, telefone ou videochamada. Para certificação digital, o comparecimento presencial pode ser necessário dependendo do tipo de certificado.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="f-brand-logo">
+        <img src="logo.png" alt="JR Contabilidade" class="f-logo-img">
+      </div>
+      <p class="f-desc">Contabilidade estratégica e consultoria que gera resultados. Confiança, transparência e crescimento garantidos para o seu negócio.</p>
+      <div class="f-socials">
+        <a href="#" class="f-soc">IG</a>
+        <a href="https://wa.me/5586900000000" class="f-soc" target="_blank">WA</a>
+        <a href="mailto:contato@jrcontabilidade.com.br" class="f-soc">EM</a>
+      </div>
+    </div>
+    <div>
+      <div class="f-col-t">Serviços</div>
+      <ul class="f-links">
+        <li><a href="#servicos">Contabilidade Geral</a></li>
+        <li><a href="#servicos">Certificação Digital</a></li>
+        <li><a href="#servicos">Abertura de Empresas</a></li>
+        <li><a href="#servicos">Planejamento Tributário</a></li>
+        <li><a href="#servicos">Folha de Pagamento</a></li>
+        <li><a href="#servicos">Consultoria Empresarial</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-col-t">Navegação</div>
+      <ul class="f-links">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#processo">Como Funciona</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-col-t">Contato</div>
+      <ul class="f-links">
+        <li><a href="https://wa.me/5586900000000">(86) 90000-0000</a></li>
+        <li><a href="mailto:contato@jrcontabilidade.com.br">contato@jrcontabilidade.com.br</a></li>
+        <li><a href="#">Rua das Palmeiras, 450</a></li>
+        <li><a href="#">Centro, Teresina-PI</a></li>
+        <li><a href="#">CEP: 64000-000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span class="f-copy">© 2025 <span>JR Contabilidade</span> · Todos os direitos reservados.</span>
+    <span class="f-crc">Escritório de Contabilidade · Teresina-PI · CRC-PI</span>
+  </div>
+  <div class="f-disc">Projeto fictício desenvolvido como peça de portfólio. Empresa, dados e depoimentos são ilustrativos.</div>
+</footer>
+
+<!-- ── WHATSAPP FLOAT ────────────────────────────────── -->
+<div class="wa-float">
+  <a href="https://wa.me/5586900000000" class="wa-btn" target="_blank">
+    Falar com especialista →
+  </a>
+</div>
+
+<script>
+/* ── PARTICLES (branco e vermelho escuro no fundo vermelho) ── */
+(function(){
+  const cv=document.getElementById('canvas-particles'),cx=cv.getContext('2d');
+  let pts=[];
+  function resize(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight}
+  class P{
+    constructor(){this.reset()}
+    reset(){
+      this.x=Math.random()*cv.width;this.y=Math.random()*cv.height;
+      this.r=Math.random()*1.6+.3;
+      this.vx=(Math.random()-.5)*.22;this.vy=(Math.random()-.5)*.22;
+      this.a=Math.random()*.25+.05;
+      this.col=Math.random()>.6?'#ffffff':'#8B1A1A';
+    }
+    update(){this.x+=this.vx;this.y+=this.vy;if(this.x<0||this.x>cv.width||this.y<0||this.y>cv.height)this.reset()}
+    draw(){cx.save();cx.globalAlpha=this.a;cx.fillStyle=this.col;cx.beginPath();cx.arc(this.x,this.y,this.r,0,Math.PI*2);cx.fill();cx.restore()}
+  }
+  function init(){resize();pts=[];const n=Math.min(Math.floor(cv.width*cv.height/10000),90);for(let i=0;i<n;i++)pts.push(new P())}
+  function draw(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    pts.forEach(p=>{p.update();p.draw()});
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<80){cx.save();cx.globalAlpha=(1-d/80)*.07;cx.strokeStyle='#ffffff';cx.lineWidth=.4;cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.stroke();cx.restore()}
+    }
+    requestAnimationFrame(draw);
+  }
+  window.addEventListener('resize',init);
+  init();draw();
+})();
+
+/* ── NAVBAR ────────────────────────────────────────── */
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50)
+});
+
+/* ── MOBILE NAV ────────────────────────────────────── */
+function toggleNav(){
+  document.getElementById('navLinks').classList.toggle('open');
+  document.getElementById('ham').classList.toggle('open');
+}
+function closeNav(){
+  document.getElementById('navLinks').classList.remove('open');
+  document.getElementById('ham').classList.remove('open');
+}
+
+/* ── SMOOTH SCROLL ─────────────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    const h=this.getAttribute('href');
+    if(h==='#')return;
+    e.preventDefault();
+    const t=document.querySelector(h);
+    if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-75,behavior:'smooth'});
+  });
+});
+
+/* ── REVEAL ON SCROLL ──────────────────────────────── */
+const ro=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('done')});
+},{threshold:.13,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+/* ── COUNTER ANIMATION ─────────────────────────────── */
+function animCount(el,target,dur=2000){
+  let s=0;
+  const run=(ts)=>{
+    if(!s)s=ts;
+    const p=Math.min((ts-s)/dur,1);
+    const v=Math.floor((1-Math.pow(1-p,3))*target);
+    el.textContent=v+(target>=100?'+':'');
+    if(p<1)requestAnimationFrame(run);
+    else el.textContent=target+(target>=100?'+':'');
+  };
+  requestAnimationFrame(run);
+}
+const co=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const n=parseInt(e.target.dataset.count);
+      if(n)animCount(e.target,n);
+      co.unobserve(e.target);
+    }
+  });
+},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+/* ── PHONE MASK ────────────────────────────────────── */
+document.querySelectorAll('input[type="tel"],#agTel').forEach(i=>{
+  i.addEventListener('input',function(){
+    let v=this.value.replace(/\D/g,'');
+    v=v.replace(/^(\d{2})(\d)/,'($1) $2');
+    v=v.replace(/(\d{5})(\d{4})$/,'$1-$2');
+    this.value=v;
+  });
+});
+
+/* ── CALENDÁRIO FISCAL ─────────────────────────────── */
+const MONTHS=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+
+// Feriados nacionais 2025–2026 (formato YYYY-MM-DD)
+const FERIADOS=new Set([
+  '2025-01-01','2025-04-18','2025-04-21','2025-05-01','2025-06-19',
+  '2025-09-07','2025-10-12','2025-11-02','2025-11-15','2025-11-20','2025-12-25',
+  '2026-01-01','2026-04-03','2026-04-21','2026-05-01','2026-06-04',
+  '2026-09-07','2026-10-12','2026-11-02','2026-11-15','2026-11-20','2026-12-25',
+]);
+
+function isBusDay(d){
+  const wd=d.getDay();
+  if(wd===0||wd===6)return false;
+  const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  return !FERIADOS.has(k);
+}
+function nextBusDay(d){
+  const r=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+  while(!isBusDay(r))r.setDate(r.getDate()+1);
+  return r;
+}
+function lastBusDayOfMonth(y,m0){
+  const r=new Date(y,m0+1,0);
+  while(!isBusDay(r))r.setDate(r.getDate()-1);
+  return r;
+}
+function nthBusDayOfMonth(y,m0,n){
+  const r=new Date(y,m0,1);
+  let c=0;
+  while(r.getMonth()===m0){
+    if(isBusDay(r)){c++;if(c===n)return r;}
+    r.setDate(r.getDate()+1);
+  }
+  return null;
+}
+
+function getObrigacoes(y,m1){
+  const m0=m1-1;
+  const push=(baseD,name,desc,tipo)=>{
+    const bd=nextBusDay(new Date(y,m0,baseD));
+    if(bd.getMonth()===m0)return{d:bd.getDate(),name,desc,tipo};
+    return null;
+  };
+  const items=[];
+  const add=item=>{if(item)items.push(item);};
+
+  // ── MENSAIS ──
+  add(push(7,'FGTS','Recolhimento do Fundo de Garantia por Tempo de Serviço','Trabalhista'));
+  add(push(7,'eSocial — Eventos Periódicos','Transmissão de eventos periódicos de folha de pagamento','Trabalhista'));
+  add(push(20,'DAS Simples Nacional','Documento de Arrecadação do Simples Nacional — ME e EPP','Simples'));
+  add(push(20,'INSS Contribuinte Individual','Contribuição previdenciária — profissionais autônomos e segurados','Previdenciário'));
+  add(push(20,'GPS Empresa','Guia de Previdência Social — recolhimento da cota patronal','Previdenciário'));
+  add(push(20,'DARF — IRRF / PIS / COFINS / CSLL','Recolhimento de tributos federais retidos e apurados no mês','Federal'));
+
+  // ── TRIMESTRAIS: DCTF ──
+  // Vence no 15º dia útil do 2º mês após encerramento do trimestre
+  // Q1 (jan-mar) → maio | Q2 (abr-jun) → agosto | Q3 (jul-set) → novembro | Q4 (out-dez) → fevereiro
+  if([5,8,11,2].includes(m1)){
+    const dctf=nthBusDayOfMonth(y,m0,15);
+    if(dctf)items.push({d:dctf.getDate(),name:'DCTF',desc:'Declaração de Débitos e Créditos Tributários Federais — entrega trimestral','tipo':'Federal'});
+  }
+
+  // ── ANUAIS ──
+  if(m1===2){
+    // DIRF — último dia útil de fevereiro
+    const dirf=lastBusDayOfMonth(y,m0);
+    items.push({d:dirf.getDate(),name:'DIRF',desc:'Declaração do Imposto de Renda Retido na Fonte',tipo:'Federal'});
+  }
+  if(m1===3){
+    // RAIS — até 28 de março (próximo dia útil)
+    const rais=nextBusDay(new Date(y,m0,28));
+    if(rais.getMonth()===m0)items.push({d:rais.getDate(),name:'RAIS',desc:'Relação Anual de Informações Sociais — obrigação trabalhista anual',tipo:'Trabalhista'});
+    // DEFIS — 31 de março (próximo dia útil)
+    const defis=nextBusDay(new Date(y,m0,31));
+    if(defis.getMonth()===m0)items.push({d:defis.getDate(),name:'DEFIS',desc:'Declaração de Informações Socioeconômicas e Fiscais — Simples Nacional',tipo:'Simples'});
+  }
+  if(m1===4){
+    // DIRPF — 30 de abril (próximo dia útil)
+    const dirpf=nextBusDay(new Date(y,m0,30));
+    if(dirpf.getMonth()===m0)items.push({d:dirpf.getDate(),name:'DIRPF',desc:'Declaração do Imposto de Renda Pessoa Física — prazo final',tipo:'Federal'});
+    // DEFIS prorrogada: se 31/mar caiu em abril
+    const defisAbr=nextBusDay(new Date(y,2,31));
+    if(defisAbr.getMonth()===m0)items.push({d:defisAbr.getDate(),name:'DEFIS (prorrogada)',desc:'Declaração de Informações Socioeconômicas e Fiscais — Simples Nacional',tipo:'Simples'});
+  }
+  if(m1===5){
+    // ECD — último dia útil de maio
+    const ecd=lastBusDayOfMonth(y,m0);
+    items.push({d:ecd.getDate(),name:'ECD',desc:'Escrituração Contábil Digital — entrega ao SPED Contábil',tipo:'Federal'});
+    // DASN-SIMEI — 31 de maio (próximo dia útil)
+    const dasn=nextBusDay(new Date(y,m0,31));
+    if(dasn.getMonth()===m0)items.push({d:dasn.getDate(),name:'DASN-SIMEI',desc:'Declaração Anual do Simples Nacional — Microempreendedor Individual',tipo:'MEI'});
+  }
+  if(m1===7){
+    // ECF — último dia útil de julho
+    const ecf=lastBusDayOfMonth(y,m0);
+    items.push({d:ecf.getDate(),name:'ECF',desc:'Escrituração Contábil Fiscal — Lucro Real e Lucro Presumido',tipo:'Federal'});
+  }
+
+  return items.sort((a,b)=>a.d-b.d);
+}
+
+let calDate=new Date();
+function renderCal(){
+  const m1=calDate.getMonth()+1,y=calDate.getFullYear();
+  document.getElementById('calTitle').textContent=MONTHS[m1-1]+' de '+y;
+  const hoje=new Date(new Date().getFullYear(),new Date().getMonth(),new Date().getDate());
+  const list=document.getElementById('calList');
+  const items=getObrigacoes(y,m1);
+  if(!items.length){list.innerHTML='<div class="cal-empty">Nenhuma obrigação cadastrada para este mês.</div>';return;}
+  list.innerHTML=items.map(item=>{
+    const dt=new Date(y,m1-1,item.d);
+    const diff=Math.round((dt-hoje)/(1000*60*60*24));
+    const cls=diff>=0&&diff<=7?'urgent':diff>=0&&diff<=15?'soon':'';
+    const badge=diff>=0&&diff<=7?'Urgente':diff>=0&&diff<=15?'Em breve':item.tipo;
+    return`<div class="cal-item ${cls}">
+      <div class="cal-date">${String(item.d).padStart(2,'0')}<small>${MONTHS[m1-1].slice(0,3).toUpperCase()}</small></div>
+      <div><div class="cal-name">${item.name}</div><div class="cal-desc">${item.desc}</div></div>
+      <div class="cal-badge">${badge}</div>
+    </div>`;
+  }).join('');
+}
+function calNav(dir){calDate=new Date(calDate.getFullYear(),calDate.getMonth()+dir,1);renderCal();}
+renderCal();
+
+/* ── FAQ ───────────────────────────────────────────── */
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+/* ── MODAL AGENDAMENTO ─────────────────────────────── */
+function openModal(){document.getElementById('agendModal').classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){document.getElementById('agendModal').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+function submitAgend(e){
+  e.preventDefault();
+  const nome=document.getElementById('agNome').value;
+  const tel=document.getElementById('agTel').value;
+  const tipo=document.getElementById('agTipo').value||'Não informado';
+  const hora=document.getElementById('agHora').value||'Não informado';
+  const assunto=document.getElementById('agAssunto').value||'Consulta geral';
+  const msg=encodeURIComponent(
+    `Olá! Gostaria de agendar uma consulta gratuita.\n\n`+
+    `Nome: ${nome}\nTelefone: ${tel}\nTipo de empresa: ${tipo}\nMelhor horário: ${hora}\nAssunto: ${assunto}`
+  );
+  window.open('https://wa.me/5586900000000?text='+msg,'_blank');
+  closeModal();
+}
+
+/* ── FORM SUBMIT ───────────────────────────────────── */
+function handleForm(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.fsub');
+  const sp=btn.querySelector('span');
+  const orig=sp.textContent;
+  sp.textContent='Enviando...';btn.disabled=true;
+  setTimeout(()=>{
+    sp.textContent='Mensagem Enviada!';
+    btn.style.cssText='background:#10B981;border-color:#10B981';
+    setTimeout(()=>{
+      sp.textContent=orig;btn.disabled=false;btn.style.cssText='';
+      e.target.reset();
+    },3000);
+  },1600);
+}
+</script>
+</body>
+</html>
